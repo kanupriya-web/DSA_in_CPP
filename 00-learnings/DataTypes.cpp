@@ -55,4 +55,4 @@ typedef struct employee{
     cout<<"the address of a is :"<<ptr<<endl;
     cout<<"the value of a is :"<<*ptr<<endl;
     return 0;
-} 
+}

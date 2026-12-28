@@ -1,4 +1,5 @@
 //Cppreference.com
+//g++ -std=c++17 basics.cpp -o basics && ./a.out
 //system header file.
 #include<iostream>
 #include<iomanip>//input output manipulators
